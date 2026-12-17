@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">El Ahorcado</string>
+
+    <string name="player_name">Nombre del jugador</string>
+    <string name="name_required">Escribe tu nombre</string>
+
+    <string name="play">Juego</string>
+    <string name="settings">Ajustes</string>
+    <string name="result">Resultado</string>
+
+    <string name="difficulty">Dificultad</string>
+    <string name="diff_facil">Fácil</string>
+    <string name="diff_normal">Normal</string>
+    <string name="diff_dificil">Difícil</string>
+
+    <string name="category">Categoría</string>
+    <string name="cat_marcas">Marcas</string>
+    <string name="cat_juegosMesa">Juegos de mesa</string>
+    <string name="cat_peliculas">Películas</string>
+
+    <string name="share_score">Compartir resultado</string>
+    <string name="abandon">Abandonar</string>
+    <string name="abandon_title">¿Abandonar la partida?</string>
+    <string name="abandon_message">Perderás el progreso de la partida actual.</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+
+
+    <string name="word_count">Palabra %1$d/%2$d</string>
+    <string name="score">Puntos: %1$d</string>
+    <string name="player_label">Jugador: %1$s</string>
+    <string name="category_label">Categoría: %1$s</string>
+    <string name="attempts_left">Intentos restantes: %1$d</string>
+    <string name="letter">Letra</string>
+    <string name="try_letter">Probar</string>
+    <string name="letter_repeated">Esa letra ya la has usado</string>
+    <string name="used_letters">Letras usadas: %1$s</string>
+    <string name="hint">Pista (−1 intento)</string>
+    <string name="next_word">Siguiente</string>
+    <string name="see_result">Ver resultado</string>
+    <string name="word_guessed">¡Acertaste!</string>
+    <string name="word_lost">Has perdido</string>
+    <string name="hangman_desc">Dibujo del ahorcado</string>
+
+    <string name="result_title">Resultado final</string>
+    <string name="final_score">%1$s, tu puntuación: %2$d</string>
+    <string name="played_words">Palabras jugadas</string>
+    <string name="guessed">Acertada</string>
+    <string name="failed">Fallada</string>
+    <string name="play_again">Jugar otra vez</string>
+    <string name="share_subject">Resultado de El Ahorcado</string>
+    <string name="share_text">%1$s ha conseguido %2$d puntos en El Ahorcado (%3$d de %4$d palabras acertadas)</string>
+
+    <string name="dark_theme">Tema oscuro</string>
+    <string name="words_per_game">Palabras por partida</string>
+    <string name="enable_hints">Usar pistas</string>
+    <string name="show_category">Mostrar la categoría durante la partida</string>
+
+</resources>
