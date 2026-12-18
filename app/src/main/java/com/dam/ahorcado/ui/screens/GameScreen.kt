@@ -285,7 +285,7 @@ private val previewState = GameUiState(
 @Composable
 fun GameContentPreview() {
     ElAhorcadoTheme {
-        GameContent(previewState, "Belén", "Juegos de mesa", true, true, "", {}, {}, {}, {})
+        GameContent(previewState, "Belén", "Board games", true, true, "", {}, {}, {}, {})
     }
 }
 
@@ -293,6 +293,6 @@ fun GameContentPreview() {
 @Composable
 fun GameContentDarkPreview() {
     ElAhorcadoTheme(darkTheme = true) {
-        GameContent(previewState, "Belén", "Juegos de mesa", true, true, "", {}, {}, {}, {})
+        GameContent(previewState, "Belén", "Board games", true, true, "", {}, {}, {}, {})
     }
 }
